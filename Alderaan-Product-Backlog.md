@@ -9,4 +9,12 @@
 | Feature: Create Dragon Character and Attributes | Diana |
 | Feature: Display Game Endings Based on Player Outcomes | Diana |
 
+## Draft PBIs - Kinsey Murphy
+| PBI Title | Proposed By |
+|---|---|
+| Feature: Implement Main Menu Options | Kinsey |
+| Feature: Display Player Character Stats | Kinsey |
+| Feature: Implement Player Race Selection | Kinsey |
+| Feature: Display Game Welcome Message | Kinsey |
+
 *Draft PBI titles only. The team will review, refine, estimate, and prioritize these during the Scrum meeting.*
