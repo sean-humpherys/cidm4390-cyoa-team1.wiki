@@ -16,3 +16,4 @@
 | 13 | Integrate Player–Dragon Combat | 5 | Alana | Week 2 |
 | 14 | Implement Game Endings and Language Selection | 5 | Tamaya | Week 2 |
 | 15 | Perform End-to-End Testing and Final Validation | 5 | Alana | Week 2 |
+| 16 | Develop and Validate MSTest Unit Tests | 5 | Everyone | Week 1-2 |
